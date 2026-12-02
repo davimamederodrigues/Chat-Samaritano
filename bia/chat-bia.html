@@ -95,6 +95,11 @@ button, input, textarea { font: inherit; color: inherit; }
         <h1>Bia</h1>
         <p>Instituto Samaritano de Ensino · ambiente de teste</p>
       </div>
+      <select id="modelo" class="ghost" aria-label="Modelo do Claude">
+        <option value="haiku">Haiku (rápido)</option>
+        <option value="sonnet">Sonnet (equilibrado)</option>
+        <option value="opus">Opus (mais capaz)</option>
+      </select>
       <button id="reset" class="ghost" type="button">Nova conversa</button>
     </header>
     <div id="log" class="log" aria-live="polite"></div>
@@ -145,7 +150,16 @@ const SCENARIOS = [
   ["Quando são as férias de julho?", "Informação que ainda falta"],
 ];
 
+// Modelo escolhido no topo: id do Claude + nível equivalente (usado se o modelo não estiver disponível)
+const MODELOS = {
+  haiku: { model: "claude-haiku-5-5", modelTier: "quick", nome: "Haiku 5.5" },
+  sonnet: { model: "claude-sonnet-5-5", modelTier: "default", effort: "low", nome: "Sonnet 5.5" },
+  opus: { model: "claude-opus-5-5", modelTier: "complex", effort: "low", nome: "Opus 5.5" },
+};
+const NOME_NIVEL = { quick: "modelo rápido", default: "modelo equilibrado", complex: "modelo mais capaz" };
 const $ = (id) => document.getElementById(id);
+try { const m = localStorage.getItem("bia-modelo"); if (MODELOS[m]) $("modelo").value = m; } catch {}
+$("modelo").addEventListener("change", () => { try { localStorage.setItem("bia-modelo", $("modelo").value); } catch {} });
 const log = $("log"), box = $("box"), sendBtn = $("send");
 let RULES = null, busy = false, sample = null, db = null, podeSalvar = false;
 // turns: o que vai para o Claude. historico: o que vai para o relatório e o banco (com avaliações).
@@ -166,7 +180,7 @@ function salvar() {
   if (!db || !podeSalvar || !historico.length) return;
   const dados = {
     testador: testador(), inicio, atualizado: new Date().toISOString(),
-    turnos: historico.map((h) => ({ papel: h.papel, texto: h.texto, nota: h.nota ?? null, comentario: h.comentario || "" })),
+    turnos: historico.map((h) => ({ papel: h.papel, texto: h.texto, modelo: h.modelo || null, nota: h.nota ?? null, comentario: h.comentario || "" })),
     registros,
   };
   const id = conversaId;
@@ -220,7 +234,7 @@ function mostrarTags(msg, tags) {
 // ---------- Avaliação de cada resposta ----------
 function addRating(row, item) {
   const bar = document.createElement("div"); bar.className = "rate";
-  const label = document.createElement("span"); label.textContent = "Esta resposta:";
+  const label = document.createElement("span"); label.textContent = item.modelo + " · Esta resposta:";
   const up = document.createElement("button"); up.type = "button"; up.textContent = "👍"; up.setAttribute("aria-label", "Boa resposta"); up.setAttribute("aria-pressed", "false");
   const down = document.createElement("button"); down.type = "button"; down.textContent = "👎"; down.setAttribute("aria-label", "Resposta ruim"); down.setAttribute("aria-pressed", "false");
   const ok = document.createElement("span");
@@ -283,15 +297,22 @@ async function send(text) {
     if (!RULES) RULES = await loadRules();
     const recent = turns.slice(-30);
     while (recent[0].role !== "user") recent.shift();
-    const { text: reply } = await sample([{ role: "user", content: RULES }, ...recent], {
-      cache: false, modelTier: "quick",
+    const escolha = MODELOS[$("modelo").value] || MODELOS.haiku;
+    const opcoes = {
+      cache: false, model: escolha.model, modelTier: escolha.modelTier,
       onText: ({ text }) => { msg.textContent = split(text).clean || "…"; log.scrollTop = log.scrollHeight; },
-    });
+    };
+    if (escolha.effort) opcoes.effort = escolha.effort;
+    const resultado = await sample([{ role: "user", content: RULES }, ...recent], opcoes);
+    const reply = resultado.text;
+    const modeloUsado = resultado.modelApplied === escolha.model
+      ? escolha.nome
+      : (NOME_NIVEL[resultado.modelTierApplied] || "outro modelo") + " (o " + escolha.nome + " não estava disponível)";
     const { clean, tags } = split(reply);
     msg.textContent = clean;
     mostrarTags(msg, tags);
     turns.push({ role: "assistant", content: reply });
-    const item = { papel: "bia", texto: clean, nota: null, comentario: "" };
+    const item = { papel: "bia", texto: clean, nota: null, comentario: "", modelo: modeloUsado };
     historico.push(item);
     addRating(row, item);
     salvar();
@@ -322,7 +343,7 @@ function montarRelatorio() {
   for (const h of historico) {
     if (h.papel === "pai") linhas.push("👤 Pai/mãe: " + h.texto);
     else {
-      linhas.push("💬 Bia: " + h.texto);
+      linhas.push("💬 Bia (" + h.modelo + "): " + h.texto);
       if (h.nota) linhas.push("   Avaliação: " + (h.nota === 1 ? "👍" : "👎") + (h.comentario ? " — " + h.comentario : ""));
     }
     linhas.push("");
