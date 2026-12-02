@@ -14,6 +14,27 @@ Assistente de atendimento da escola. Ela conversa com pais interessados e pais d
 
 Para mudar o que a Bia sabe ou como ela fala, basta editar os arquivos `.md`.
 
+## Continuar em outro computador
+
+1. Instale o **Git** e o **Node.js** (versão 20 ou mais nova).
+2. Baixe o projeto (o login do GitHub abre no navegador na primeira vez):
+   ```
+   git clone https://github.com/davimamederodrigues/Chat-Samaritano.git
+   cd Chat-Samaritano
+   npm install
+   ```
+3. Configure seu nome no Git, se for um computador novo:
+   ```
+   git config --global user.name "Davi"
+   git config --global user.email "seu-email"
+   ```
+4. Só se for rodar o site localmente: copie `.dev.vars.exemplo` para `.dev.vars` e preencha as chaves.
+5. Para publicar no Cloudflare pelo terminal: `npx wrangler login` (uma vez) e `npm run deploy`.
+
+O chat de teste no Claude, o Supabase e os secrets do Cloudflare ficam online e não precisam ser copiados. O histórico de decisões está em `PROJETO-BIA.md`.
+
+Antes de começar a trabalhar, rode `git pull`. No fim, rode `git add -A`, `git commit -m "o que mudou"` e `git push`, para os dois computadores ficarem iguais.
+
 ## Rodar no computador
 
 1. Copie `.dev.vars.exemplo` para `.dev.vars` e preencha as chaves.
