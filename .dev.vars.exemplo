@@ -1,0 +1,11 @@
+# Copie este arquivo para ".dev.vars" e preencha. O ".dev.vars" NUNCA vai para o GitHub.
+
+# Chave da API do Claude (console.anthropic.com > API Keys)
+ANTHROPIC_API_KEY=
+
+# Supabase (Project Settings > Data API para a URL; API Keys para a chave secreta "secret" ou "service_role")
+SUPABASE_URL=https://SEU-PROJETO.supabase.co
+SUPABASE_KEY=
+
+# Senha que os testadores da escola vão digitar
+SENHA_TESTE=

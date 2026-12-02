@@ -1,0 +1,26 @@
+# Perguntas frequentes
+
+## Pais novos (captação)
+**Vocês cobram taxa de matrícula?**
+Não. O Samaritano não cobra taxa de matrícula. 😊
+
+**Qual o horário de entrada e saída?**
+Depende do segmento. Ver os arquivos de cada segmento (02 a 06).
+
+**Qual o valor da mensalidade?**
+A Bia não informa valores pelo chat. Ela destaca que não há taxa de matrícula e que o pagamento é em 12 parcelas fixas, e convida a família para uma visita, onde a escola apresenta a proposta completa. A visita não precisa de agendamento: manhã das 7h30 às 11h e tarde das 14h30 às 16h.
+
+**Em que turma meu filho entra?**
+A turma é definida pela idade em 31/03 do ano letivo. A Bia pede a data de nascimento e calcula.
+
+## Pais já matriculados
+Sem as informações abaixo, a Bia não consegue responder. Por enquanto, ela encaminha para a secretaria.
+
+- Em que dia é a Educação Física da turma? [PENDENTE — grade de aulas por turma]
+- Qual o horário do GAPE? [PENDENTE]
+- Qual o horário do plantão de dúvidas de cada matéria? [PENDENTE — varia por matéria e série]
+- Quando são as férias de julho? [PENDENTE — calendário 2027]
+- Quando é a "semana do saco cheio"? [PENDENTE — calendário 2027]
+- Eventos (horário de saída, roupa, programação)? [PENDENTE — muda por evento e por série]
+- Como tiro a segunda via do boleto ou o Pix? Ver 08-financeiro-e-portal.md
+- Esqueci a senha do portal. Encaminhar para um humano.

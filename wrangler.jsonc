@@ -1,0 +1,25 @@
+{
+  // Configuração do Cloudflare Worker da Bia
+  "name": "bia-samaritano",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+
+  // Página do chat (pasta public). Rotas /api/* vão para o código do Worker.
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+
+  // Permite importar os arquivos .md (instruções e base de conhecimento) como texto
+  "rules": [{ "type": "Text", "globs": ["**/*.md"], "fallthrough": true }],
+
+  // Configurações não secretas. As secretas ficam em .dev.vars (local) e em "secrets" no Cloudflare.
+  "vars": {
+    "MODELO": "claude-opus-5-5",
+    "ESFORCO": "low"
+  },
+
+  "observability": { "enabled": true }
+}
