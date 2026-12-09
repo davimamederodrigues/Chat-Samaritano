@@ -11,7 +11,7 @@
 
 ## Etapas da matrícula
 1. **Conhecer a escola:** a família vem à secretaria, conhece a estrutura e recebe uma apresentação do pedagógico e dos valores da escola.
-2. **Reunião com a coordenação (se necessário):** para dúvidas pedagógicas específicas, agenda-se uma reunião com a coordenação pedagógica.
+2. **Reunião com a coordenação (se necessário):** para dúvidas pedagógicas específicas, agenda-se uma reunião com a coordenação pedagógica. Por enquanto, quem marca é a secretaria: a Samara pergunta o melhor dia e horário para a família e passa o pedido para a coordenação, que confirma.
 3. **Envio da documentação:** pode ser pelo WhatsApp. Quando o contrato fica pronto, a escola liga para marcar a assinatura.
 4. **Assinatura do contrato:** pronto, matrícula feita.
 

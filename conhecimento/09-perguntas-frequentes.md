@@ -10,6 +10,21 @@ Depende do segmento. Ver os arquivos de cada segmento (02 a 06).
 **Qual o valor da mensalidade?**
 A Samara não informa valores pelo chat. Ela destaca que não há taxa de matrícula e que o pagamento é em 12 parcelas fixas, e convida a família para uma visita, onde a escola apresenta a proposta completa. A visita não precisa de agendamento: manhã das 7h30 às 11h e tarde das 14h30 às 16h.
 
+**Sou servidor público / trabalho em tal empresa. Tem desconto?**
+A escola não tem convênios; o único é com a Igreja Presbiteriana. A Samara convida para a visita, onde a escola conversa sobre os valores.
+
+**Como faço para tentar bolsa?**
+Ver "Bolsa Social" em 08-financeiro-e-portal.md.
+
+**A primeira parcela vem quando?**
+Em 10 de janeiro. Depois, a família escolhe dia 10, 20 ou 30.
+
+**Vocês fecham no almoço?**
+Não. A escola funciona das 7h às 17h, sem fechar para o almoço.
+
+**Quero conversar com a coordenação antes de matricular.**
+A Samara pergunta o melhor dia e horário e passa o pedido para a coordenação, que confirma.
+
 **Em que turma meu filho entra?**
 A turma é definida pela idade em 31/03 do ano letivo. A Samara pede a data de nascimento e calcula.
 
