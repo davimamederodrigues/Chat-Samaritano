@@ -1,7 +1,7 @@
-// Cérebro da Bia (Cloudflare Worker).
+// Cérebro da Samara (Cloudflare Worker).
 // Rotas:
 //   POST /api/entrar   confere a senha de teste
-//   POST /api/chat     conversa com a Bia (resposta em streaming)
+//   POST /api/chat     conversa com a Samara (resposta em streaming)
 //   POST /api/avaliar  salva 👍/👎 e comentário de uma resposta
 // Qualquer outro caminho serve a página do chat (pasta public).
 import Anthropic from "@anthropic-ai/sdk";
@@ -14,7 +14,8 @@ const ACEITA_FALLBACK = new Set(["claude-opus-5-5", "claude-sonnet-5-5", "claude
 const MARCA_ERRO = "\u0000ERRO";
 const MAX_TURNOS = 40;
 const MAX_CARACTERES = 4000;
-const REGISTRO_RE = /^\s*`?\[(INTERESSADO|ENCAMINHADO):\s*([^\]]*)\]`?\s*$/gim;
+const REGISTRO_RE = /^\s*`?\[(INTERESSADO|ENCAMINHADO|SEGUNDA\s+CHAMADA):\s*([^\]]*)\]`?\s*$/gim;
+const TIPO_REGISTRO = { "INTERESSADO": "interessado", "ENCAMINHADO": "encaminhamento", "SEGUNDA CHAMADA": "segunda_chamada" };
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 export default {
@@ -138,7 +139,7 @@ async function registrar(env, d) {
   const registros = [...d.resposta.matchAll(REGISTRO_RE)].map(([, tipo, conteudo]) => ({
     conversa_id: d.conversaId,
     mensagem_id: d.mensagemId,
-    tipo: tipo.toUpperCase() === "INTERESSADO" ? "interessado" : "encaminhamento",
+    tipo: TIPO_REGISTRO[tipo.toUpperCase().replace(/\s+/g, " ")],
     conteudo: conteudo.trim(),
   }));
   if (registros.length) await inserir(env, "registros", registros);

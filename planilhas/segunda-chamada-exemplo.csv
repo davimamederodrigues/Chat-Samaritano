@@ -1,0 +1,5 @@
+﻿Data do pedido;Aluno;Série/turma;Matérias;Quantidade;Situação;Valor;Responsável;Telefone;Conferido pela coordenação;Data da prova;Observações
+04/12/2026 09:12;Exemplo: Pedro Almeida;7º ano;Matemática;1;Pix — comprovante enviado;R$ 35,00;Carla Almeida;(16) 90000-0001;Sim;;Exemplo fictício
+04/12/2026 14:40;Exemplo: Júlia Souza;9º ano;Português, História;2;Pix — comprovante enviado;R$ 70,00;Marcos Souza;(16) 90000-0002;Não;;Exemplo fictício
+05/12/2026 08:05;Exemplo: Lucas Ferreira;1ª série EM;Química;1;Atestado enviado;Isento;Ana Ferreira;(16) 90000-0003;Sim;;Exemplo fictício
+05/12/2026 11:30;Exemplo: Beatriz Lima;5º ano B;Ciências, Geografia, Inglês;3;Pix — aguardando comprovante;R$ 105,00;Paulo Lima;(16) 90000-0004;Não;;Exemplo fictício

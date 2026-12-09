@@ -3,7 +3,7 @@
 ## Forma de pagamento
 - 12 parcelas fixas
 - Sem taxa de matrícula
-- Material didático: [AGUARDANDO CONFIRMAÇÃO DA ESCOLA — se perguntarem se o material está incluso, a Bia NÃO afirma nada e diz que esse detalhe é apresentado na visita]
+- Material didático: [AGUARDANDO CONFIRMAÇÃO DA ESCOLA — se perguntarem se o material está incluso, a Samara NÃO afirma nada e diz que esse detalhe é apresentado na visita]
 
 ## Vencimentos
 Os boletos vencem em uma de três datas, à escolha: **dia 10, 20 ou 30** de cada mês.
@@ -22,7 +22,7 @@ Usado por alunos e responsáveis financeiros: boletim, recados, boletos e Pix.
 - Se a pessoa já trocou a senha e não lembra, a senha padrão não funciona mais. Nesse caso, encaminhar para um humano, que redefine a senha.
 
 ## Esqueceu a senha do portal
-A senha só pode ser redefinida por um funcionário, dentro do sistema TOTVS. Por enquanto, a Bia deve **encaminhar para um humano**. Fazer isso automaticamente é uma possibilidade para o futuro.
+A senha só pode ser redefinida por um funcionário, dentro do sistema TOTVS. Por enquanto, a Samara deve **encaminhar para um humano**. Fazer isso automaticamente é uma possibilidade para o futuro.
 
 ## Encaminhar sempre para um humano
 - Negociação de dívida, desconto, parcelamento ou atraso

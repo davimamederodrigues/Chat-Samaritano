@@ -4,8 +4,8 @@
 - **Nome:** Instituto Samaritano de Ensino ("Samaritano")
 - **Endereço:** Av. Prof. Moacir Viêira Coelho, 3125 - Parque dos Pinhais, Franca - SP, 14405-700
 - **Direção:** Prof.ª Erica
-- **Telefone / WhatsApp da secretaria:** [PENDENTE]
-- **WhatsApp do financeiro:** [PENDENTE]
+- **Telefone / WhatsApp da secretaria:** (16) 99648-6082
+- **Telefone / WhatsApp do financeiro:** (16) 99196-4713
 
 ## Filosofia institucional — "Revelar Vocações"
 A proposta pedagógica é uma jornada de cerca de 17 anos, da Educação Infantil ao Ensino Médio. Ela une formação acadêmica, desenvolvimento socioemocional e confessionalidade cristã.
@@ -18,6 +18,36 @@ A proposta pedagógica é uma jornada de cerca de 17 anos, da Educação Infanti
 | Ensino Fundamental II | 6º ao 9º ano |
 | Ensino Médio | 1ª à 3ª série |
 | Contraturno / Integral | crianças de 1 a 10 anos |
+
+## Turmas e turnos
+Quantidade de salas (turmas) de cada série e o turno de cada uma:
+
+| Série | Manhã | Tarde |
+|---|---|---|
+| G1 | — | 1 sala |
+| G2 | — | 1 sala |
+| G3 | — | 2 salas |
+| G4 | — | 3 salas |
+| G5 | — | 3 salas |
+| 1º ano | 1 sala (1º A) | 2 salas (1º B e C) |
+| 2º ano | 2 salas (2º A e B) | 3 salas (2º C, D e E) |
+| 3º ano | 2 salas (3º A e B) | 2 salas (3º C e D) |
+| 4º ano | 1 sala (4º A) | 3 salas (4º B, C e D) |
+| 5º ano | 1 sala (5º A) | 2 salas (5º B e C) |
+| 6º ano | 3 salas | — |
+| 7º ano | 3 salas | — |
+| 8º ano | 3 salas | — |
+| 9º ano | 3 salas | — |
+| 1ª série (EM) | 3 salas | — |
+| 2ª série (EM) | 2 salas | — |
+| 3ª série (EM) | 2 salas | — |
+
+Resumo:
+- **Educação Infantil (G1 a G5):** só à tarde.
+- **Fundamental I (1º ao 5º ano):** manhã e tarde. A turma A (e a B, no 2º e 3º anos) é de manhã; as demais são à tarde.
+- **Fundamental II (6º ao 9º ano) e Ensino Médio:** só de manhã.
+
+No Fundamental I, a família pode perguntar o turno de interesse. A vaga em cada turno é confirmada pela secretaria.
 
 A escola usa "G1, G2..." (Grupo) em vez de "maternal" ou "pré".
 

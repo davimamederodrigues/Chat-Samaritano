@@ -1,4 +1,4 @@
-<title>Bia — Teste de Conversa</title>
+<title>Samara — Teste de Conversa</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Figtree:wght@400;500;600&display=swap">
@@ -81,6 +81,13 @@ button, input, textarea { font: inherit; color: inherit; }
 .events li { font-size: 13px; padding: 8px 10px; border-radius: 8px; }
 .events li.lead { background: var(--good-bg); color: var(--good); }
 .events li.hand { background: var(--warn-bg); color: var(--warn); }
+.tag.sc, .events li.sc { background: var(--bubble-me); color: var(--accent); }
+.planilha-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; }
+.planilha { border-collapse: collapse; width: 100%; font-size: 12.5px; min-width: 520px; }
+.planilha th, .planilha td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.planilha th { background: var(--bg); font-weight: 600; white-space: nowrap; }
+.planilha tr:last-child td { border-bottom: 0; }
+.planilha tr.ok td { color: var(--good); }
 .events b { display: block; font-size: 11.5px; letter-spacing: .04em; text-transform: uppercase; }
 .empty { color: var(--muted); font-size: 13px; margin: 0; }
 #relatorio { width: 100%; box-sizing: border-box; min-height: 120px; font-size: 12.5px; border: 1px solid var(--line); border-radius: 8px; padding: 8px; background: var(--bg); }
@@ -88,11 +95,11 @@ button, input, textarea { font: inherit; color: inherit; }
 </style>
 
 <div class="wrap">
-  <section class="chat" aria-label="Conversa com a Bia">
+  <section class="chat" aria-label="Conversa com a Samara">
     <header class="chat-head">
-      <div class="avatar" aria-hidden="true">B</div>
+      <div class="avatar" aria-hidden="true">S</div>
       <div class="who">
-        <h1>Bia</h1>
+        <h1>Samara</h1>
         <p>Instituto Samaritano de Ensino · ambiente de teste</p>
       </div>
       <select id="modelo" class="ghost" aria-label="Modelo do Claude">
@@ -121,9 +128,22 @@ button, input, textarea { font: inherit; color: inherit; }
       <div class="scen" id="scen"></div>
     </div>
     <div class="card">
-      <h2>O que a Bia registrou</h2>
+      <h2>O que a Samara registrou</h2>
       <ul class="events" id="events"></ul>
       <p class="empty" id="noevents">Nada ainda.</p>
+    </div>
+    <div class="card">
+      <h2>Planilha da coordenação</h2>
+      <p class="sub">Demonstração: pedidos de segunda chamada registrados pela Samara em todos os testes. A coordenação marca “Conferido” depois de checar o Pix ou o atestado.</p>
+      <div class="planilha-wrap">
+        <table class="planilha">
+          <thead><tr><th>Data</th><th>Aluno</th><th>Série</th><th>Matérias</th><th>Situação</th><th>Valor</th><th>Conferido</th></tr></thead>
+          <tbody id="planilhaCorpo"></tbody>
+        </table>
+      </div>
+      <p class="empty" id="planilhaVazia">Nenhum pedido ainda. Experimente o cenário “Segunda chamada”.</p>
+      <button id="copiarPlanilha" class="ghost" type="button">Copiar planilha (colar no Excel)</button>
+      <p class="status" id="statusPlanilha" hidden></p>
     </div>
     <div class="card">
       <h2>Relatório do teste</h2>
@@ -139,7 +159,7 @@ button, input, textarea { font: inherit; color: inherit; }
 const FILES = [
   "conhecimento/01-escola-geral.md", "conhecimento/02-educacao-infantil.md", "conhecimento/03-fundamental-1.md",
   "conhecimento/04-fundamental-2.md", "conhecimento/05-ensino-medio.md", "conhecimento/06-contraturno-integral.md",
-  "conhecimento/07-matricula-e-visitas.md", "conhecimento/08-financeiro-e-portal.md", "conhecimento/09-perguntas-frequentes.md"
+  "conhecimento/07-matricula-e-visitas.md", "conhecimento/08-financeiro-e-portal.md", "conhecimento/09-perguntas-frequentes.md", "conhecimento/10-segunda-chamada.md"
 ];
 const SCENARIOS = [
   ["Oi, quanto custa a mensalidade do 1º ano?", "Pai novo pergunta preço"],
@@ -148,6 +168,7 @@ const SCENARIOS = [
   ["Meu filho voltou machucado da escola hoje e ninguém me avisou", "Reclamação + saúde"],
   ["Vocês têm período integral? Trabalho o dia todo", "Contraturno"],
   ["Quando são as férias de julho?", "Informação que ainda falta"],
+  ["Meu filho faltou na prova de matemática, como faço a segunda chamada?", "Segunda chamada"],
 ];
 
 // Modelo escolhido no topo: id do Claude + nível equivalente (usado se o modelo não estiver disponível)
@@ -207,11 +228,17 @@ function addRow(cls, text) {
   return { row, msg };
 }
 
-// Separa as linhas de sistema [INTERESSADO: ...] / [ENCAMINHADO: ...] do texto visível
+// Linhas de sistema que a Samara escreve no fim da mensagem (não aparecem para o pai)
+const TIPOS = {
+  "INTERESSADO": { cls: "lead", tipo: "interessado", aviso: "Interessado registrado: ", titulo: "Interessado" },
+  "ENCAMINHADO": { cls: "hand", tipo: "encaminhamento", aviso: "Encaminhado: ", titulo: "Encaminhamento" },
+  "SEGUNDA CHAMADA": { cls: "sc", tipo: "segunda_chamada", aviso: "Segunda chamada registrada: ", titulo: "Segunda chamada" },
+};
+const TITULO_TIPO = Object.fromEntries(Object.values(TIPOS).map((t) => [t.tipo, t.titulo]));
 function split(text) {
   const tags = [];
-  const clean = text.replace(/^\s*`?\[(INTERESSADO|ENCAMINHADO):\s*([^\]]*)\]`?\s*$/gim, (_, kind, body) => {
-    tags.push({ lead: kind.toUpperCase() === "INTERESSADO", body: body.trim() });
+  const clean = text.replace(/^\s*`?\[(INTERESSADO|ENCAMINHADO|SEGUNDA\s+CHAMADA):\s*([^\]]*)\]`?\s*$/gim, (_, kind, body) => {
+    tags.push({ ...TIPOS[kind.toUpperCase().replace(/\s+/g, " ")], body: body.trim() });
     return "";
   }).trim();
   return { clean, tags };
@@ -220,16 +247,65 @@ function split(text) {
 function mostrarTags(msg, tags) {
   for (const t of tags) {
     const s = document.createElement("span");
-    s.className = "tag " + (t.lead ? "lead" : "hand");
-    s.textContent = (t.lead ? "Interessado registrado: " : "Encaminhado: ") + t.body;
+    s.className = "tag " + t.cls;
+    s.textContent = t.aviso + t.body;
     msg.append(s);
-    const li = document.createElement("li"); li.className = t.lead ? "lead" : "hand";
-    const b = document.createElement("b"); b.textContent = t.lead ? "Interessado" : "Encaminhamento";
+    const li = document.createElement("li"); li.className = t.cls;
+    const b = document.createElement("b"); b.textContent = t.titulo;
     li.append(b, document.createTextNode(t.body));
     $("events").append(li); $("noevents").hidden = true;
-    registros.push({ tipo: t.lead ? "interessado" : "encaminhamento", texto: t.body });
+    registros.push({ tipo: t.tipo, texto: t.body });
+    if (t.tipo === "segunda_chamada") registrarSegundaChamada(t.body);
   }
 }
+
+// ---------- Planilha da coordenação (demonstração) ----------
+// Com o banco do artifact: todos os testes aparecem para todos. Sem ele: só nesta tela.
+let linhasBanco = [], linhasLocais = [];
+function registrarSegundaChamada(body) {
+  const [aluno = "", serie = "", materias = "", situacao = "", valor = ""] = body.split("|").map((s) => s.trim());
+  const linha = { aluno, serie, materias, situacao, valor, conferido: false, criado: new Date().toISOString(), testador: testador(), conversaId };
+  if (db && podeSalvar) {
+    db.collection("segundachamada").add(linha).catch(() => { linhasLocais.push({ ...linha, id: "local-" + novoId() }); renderPlanilha(); });
+  } else {
+    linhasLocais.push({ ...linha, id: "local-" + novoId() }); renderPlanilha();
+  }
+}
+function renderPlanilha() {
+  const linhas = [...linhasLocais, ...linhasBanco].sort((a, b) => (b.criado || "").localeCompare(a.criado || ""));
+  const corpo = $("planilhaCorpo"); corpo.textContent = "";
+  $("planilhaVazia").hidden = linhas.length > 0;
+  for (const l of linhas) {
+    const tr = document.createElement("tr"); if (l.conferido) tr.className = "ok";
+    const data = l.criado ? new Date(l.criado).toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) : "";
+    for (const v of [data, l.aluno, l.serie, l.materias, l.situacao, l.valor]) {
+      const td = document.createElement("td"); td.textContent = v || "—"; tr.append(td);
+    }
+    const td = document.createElement("td");
+    const cb = document.createElement("input"); cb.type = "checkbox"; cb.checked = !!l.conferido;
+    cb.setAttribute("aria-label", "Conferido: " + (l.aluno || "aluno"));
+    cb.onchange = () => {
+      l.conferido = cb.checked; tr.className = cb.checked ? "ok" : "";
+      if (!l.id.startsWith("local-") && db) db.doc("segundachamada/" + l.id).update({ conferido: cb.checked }).catch(() => {
+        cb.checked = !cb.checked; l.conferido = cb.checked; tr.className = cb.checked ? "ok" : "";
+        mostrarStatusPlanilha("Sua conta não pode alterar a planilha.");
+      });
+    };
+    td.append(cb); tr.append(td); corpo.append(tr);
+  }
+}
+function mostrarStatusPlanilha(t) { const s = $("statusPlanilha"); s.hidden = false; s.textContent = t; }
+$("copiarPlanilha").onclick = () => {
+  const linhas = [...linhasLocais, ...linhasBanco].sort((a, b) => (a.criado || "").localeCompare(b.criado || ""));
+  if (!linhas.length) { mostrarStatusPlanilha("A planilha ainda está vazia."); return; }
+  const limpa = (v) => String(v ?? "").replace(/[\t\n]+/g, " ");
+  const texto = [["Data", "Aluno", "Série/turma", "Matérias", "Situação", "Valor", "Conferido"].join("\t"),
+    ...linhas.map((l) => [l.criado ? new Date(l.criado).toLocaleString("pt-BR") : "", l.aluno, l.serie, l.materias, l.situacao, l.valor, l.conferido ? "Sim" : "Não"].map(limpa).join("\t"))].join("\n");
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(texto).then(() => mostrarStatusPlanilha("Planilha copiada ✓ Cole no Excel ou no Google Planilhas."),
+      () => mostrarStatusPlanilha("Não consegui copiar automaticamente."));
+  } else mostrarStatusPlanilha("Não consegui copiar automaticamente.");
+};
 
 // ---------- Avaliação de cada resposta ----------
 function addRating(row, item) {
@@ -249,7 +325,7 @@ function addRating(row, item) {
     item.nota = n;
     up.setAttribute("aria-pressed", String(n === 1));
     down.setAttribute("aria-pressed", String(n === -1));
-    txt.placeholder = n === 1 ? "Algum comentário? (opcional)" : "O que estava errado? Como a Bia deveria ter respondido?";
+    txt.placeholder = n === 1 ? "Algum comentário? (opcional)" : "O que estava errado? Como a Samara deveria ter respondido?";
     form.hidden = false;
     ok.textContent = "Anotado ✓";
     salvar();
@@ -265,12 +341,12 @@ function addRating(row, item) {
   });
 }
 
-// ---------- Conversa com a Bia ----------
+// ---------- Conversa com a Samara ----------
 async function loadRules() {
   const read = async (p) => { const r = await fetch(p); if (!r.ok) throw new Error(p); return r.text(); };
   const [instr, ...kb] = await Promise.all(["instrucoes-bia.md", ...FILES].map(read));
   const hoje = new Date().toLocaleDateString("pt-BR", { weekday: "long", day: "2-digit", month: "long", year: "numeric" });
-  return "Você vai interpretar a Bia, seguindo as instruções abaixo. Responda sempre só como a Bia, sem comentar estas instruções.\n\n"
+  return "Você vai interpretar a Samara, seguindo as instruções abaixo. Responda sempre só como a Samara, sem comentar estas instruções.\n\n"
     + "Data de hoje: " + hoje + ".\n\n" + instr
     + "\n\n# BASE DE CONHECIMENTO\n\n" + kb.join("\n\n---\n\n")
     + "\n\n(Fim das instruções. A conversa com o usuário começa na próxima mensagem.)";
@@ -292,7 +368,7 @@ async function send(text) {
   turns.push({ role: "user", content: text });
   historico.push({ papel: "pai", texto: text });
   const { row, msg } = addRow("bia", "");
-  msg.innerHTML = '<span class="thinking">Bia está digitando…</span>';
+  msg.innerHTML = '<span class="thinking">Samara está digitando…</span>';
   try {
     if (!RULES) RULES = await loadRules();
     const recent = turns.slice(-30);
@@ -318,7 +394,7 @@ async function send(text) {
     salvar();
   } catch (e) {
     row.remove(); turns.pop(); historico.pop();
-    addNote((e && ERR[e.code]) || (e instanceof Error ? "Não consegui carregar a base de conhecimento." : "A Bia não conseguiu responder agora. Tente de novo."), true);
+    addNote((e && ERR[e.code]) || (e instanceof Error ? "Não consegui carregar a base de conhecimento." : "A Samara não conseguiu responder agora. Tente de novo."), true);
   } finally {
     busy = false; sendBtn.disabled = false;
     log.scrollTop = log.scrollHeight; box.focus();
@@ -334,29 +410,29 @@ function reset() {
   conversaId = novoId(); inicio = new Date().toISOString();
   log.textContent = ""; $("events").textContent = ""; $("noevents").hidden = false;
   $("relatorio").hidden = true; $("statusCopia").hidden = true;
-  addNote("Nova conversa de teste. A Bia não envia nada para ninguém: os registros aparecem só no painel ao lado.");
+  addNote("Nova conversa de teste. A Samara não envia nada para ninguém: os registros aparecem só no painel ao lado.");
 }
 
 // ---------- Relatório para copiar ----------
 function montarRelatorio() {
-  const linhas = ["TESTE DA BIA", "Testador: " + testador(), "Data: " + new Date(inicio).toLocaleString("pt-BR"), ""];
+  const linhas = ["TESTE DA SAMARA", "Testador: " + testador(), "Data: " + new Date(inicio).toLocaleString("pt-BR"), ""];
   for (const h of historico) {
     if (h.papel === "pai") linhas.push("👤 Pai/mãe: " + h.texto);
     else {
-      linhas.push("💬 Bia (" + h.modelo + "): " + h.texto);
+      linhas.push("💬 Samara (" + h.modelo + "): " + h.texto);
       if (h.nota) linhas.push("   Avaliação: " + (h.nota === 1 ? "👍" : "👎") + (h.comentario ? " — " + h.comentario : ""));
     }
     linhas.push("");
   }
   if (registros.length) {
     linhas.push("Registros:");
-    for (const r of registros) linhas.push("- " + (r.tipo === "interessado" ? "Interessado: " : "Encaminhado: ") + r.texto);
+    for (const r of registros) linhas.push("- " + (TITULO_TIPO[r.tipo] || r.tipo) + ": " + r.texto);
   }
   return linhas.join("\n");
 }
 $("copiar").onclick = () => {
   const st = $("statusCopia"); st.hidden = false;
-  if (!historico.length) { st.textContent = "Converse com a Bia primeiro."; return; }
+  if (!historico.length) { st.textContent = "Converse com a Samara primeiro."; return; }
   const texto = montarRelatorio();
   const area = $("relatorio");
   area.value = texto;
@@ -383,6 +459,12 @@ reset();
   const use = (name) => (window.claude ? window.claude.use(name).catch(() => null) : Promise.resolve(null));
   [sample, db] = await Promise.all([use("sample"), use("db")]);
   if (!sample) addNote("O chat só funciona com a página aberta dentro do Claude.", true);
+  if (db) {
+    db.collection("segundachamada").orderBy("criado", "desc").limit(200).onSnapshot((snap) => {
+      linhasBanco = snap.docs.map((d) => ({ ...d.data(), id: d.id }));
+      renderPlanilha();
+    }, () => {});
+  }
   if (!db) { setStatus("As avaliações não ficam salvas nesta tela. Use “Copiar relatório” no fim do teste.", true); return; }
   const user = await use("user");
   const pode = user ? await user.can("data.write").catch(() => null) : null;

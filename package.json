@@ -2,7 +2,7 @@
   "name": "bia-samaritano",
   "version": "0.1.0",
   "private": true,
-  "description": "Bia: assistente de atendimento do Instituto Samaritano de Ensino",
+  "description": "Samara: assistente de atendimento do Instituto Samaritano de Ensino",
   "type": "module",
   "scripts": {
     "dev": "wrangler dev",

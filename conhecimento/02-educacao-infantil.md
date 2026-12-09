@@ -17,7 +17,7 @@
 - **15h00:** lanche, feito dentro da sala de aula
 - **17h15:** saída
 
-Há período da manhã na Educação Infantil? [PENDENTE]. Quem precisa de manhã pode usar o Contraturno / Integral (ver 06-contraturno-integral.md).
+A Educação Infantil funciona **só à tarde** (não há turma de manhã). Quem precisa de manhã pode usar o Contraturno / Integral (ver 06-contraturno-integral.md).
 
 ## Material
 Sistema de Ensino Positivo: 2 apostilas (1 por semestre), apostila anual de Inglês, agenda escolar e acesso ao Portal TOTVS.

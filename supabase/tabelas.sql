@@ -1,4 +1,4 @@
--- Tabelas da Bia no Supabase.
+-- Tabelas da Samara no Supabase.
 -- Como usar: no painel do Supabase, abra "SQL Editor", cole este arquivo inteiro e clique em "Run".
 -- Pode rodar mais de uma vez sem problema.
 
@@ -35,18 +35,18 @@ create table if not exists registros (
   id bigint generated always as identity primary key,
   conversa_id uuid not null references conversas(id) on delete cascade,
   mensagem_id uuid references mensagens(id) on delete cascade,
-  tipo text not null check (tipo in ('interessado', 'encaminhamento')),
+  tipo text not null check (tipo in ('interessado', 'encaminhamento', 'segunda_chamada')),
   conteudo text not null,
   criada_em timestamptz not null default now()
 );
 
--- Segurança: ninguém acessa pelo navegador. Só o servidor da Bia, com a chave secreta.
+-- Segurança: ninguém acessa pelo navegador. Só o servidor da Samara, com a chave secreta.
 alter table conversas  enable row level security;
 alter table mensagens  enable row level security;
 alter table avaliacoes enable row level security;
 alter table registros  enable row level security;
 
--- Visão pronta para a revisão: cada avaliação com a pergunta e a resposta da Bia.
+-- Visão pronta para a revisão: cada avaliação com a pergunta e a resposta da Samara.
 create or replace view revisao_avaliacoes with (security_invoker = true) as
 select
   a.criada_em,

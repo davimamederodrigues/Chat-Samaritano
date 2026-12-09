@@ -1,4 +1,4 @@
-# Bia — Instituto Samaritano de Ensino
+# Samara — Instituto Samaritano de Ensino
 
 Assistente de atendimento da escola. Ela conversa com pais interessados e pais de alunos, tira dúvidas, capta matrículas e encaminha para a secretaria o que não pode resolver sozinha.
 
@@ -12,7 +12,7 @@ Assistente de atendimento da escola. Ela conversa com pais interessados e pais d
 | Base de conhecimento | `conhecimento/*.md` | Informações da escola |
 | Banco de dados | `supabase/tabelas.sql` | Conversas, mensagens, avaliações e registros |
 
-Para mudar o que a Bia sabe ou como ela fala, basta editar os arquivos `.md`.
+Para mudar o que a Samara sabe ou como ela fala, basta editar os arquivos `.md`.
 
 ## Continuar em outro computador
 
@@ -54,9 +54,9 @@ npx wrangler secret put SENHA_TESTE
 
 ## Revisar os testes
 
-No Supabase, abra **Table Editor** e veja a visão `revisao_avaliacoes`: cada 👍/👎 aparece com a pergunta, a resposta da Bia e o comentário de quem testou.
+No Supabase, abra **Table Editor** e veja a visão `revisao_avaliacoes`: cada 👍/👎 aparece com a pergunta, a resposta da Samara e o comentário de quem testou.
 
 ## Configurações (`wrangler.jsonc`)
 
 - `MODELO`: modelo do Claude. O padrão é `claude-opus-5-5`. Para respostas mais rápidas e baratas, `claude-sonnet-5-5` ou `claude-haiku-5-5`.
-- `ESFORCO`: quanto a Bia pensa antes de responder (`low`, `medium`, `high`). O padrão é `low`, que funciona bem para conversa.
+- `ESFORCO`: quanto a Samara pensa antes de responder (`low`, `medium`, `high`). O padrão é `low`, que funciona bem para conversa.

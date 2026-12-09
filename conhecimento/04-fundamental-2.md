@@ -8,7 +8,7 @@ Uma etapa de autonomia, amadurecimento e preparação para o futuro. Os alunos s
 ## Horário
 - **Entrada:** 7h
 - **Saída:** 12h20
-- Só período da manhã? [PENDENTE]
+- Só período da manhã (não há turmas à tarde). São 3 salas por série.
 
 ## Material didático
 Editora Positivo, com 4 volumes anuais (livro-texto e caderno de atividades), em conformidade com a BNCC.

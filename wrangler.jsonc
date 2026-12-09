@@ -1,5 +1,5 @@
 {
-  // Configuração do Cloudflare Worker da Bia
+  // Configuração do Cloudflare Worker da Samara
   "name": "bia-samaritano",
   "main": "src/index.js",
   "compatibility_date": "2026-11-01",

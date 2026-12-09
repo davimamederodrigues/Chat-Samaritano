@@ -1,4 +1,4 @@
-# Projeto Bia (Instituto Samaritano de Ensino)
+# Projeto Samara (Instituto Samaritano de Ensino)
 
 Agente de atendimento escolar construído com o Davi, etapa por etapa. Antes de qualquer coisa, leia `PROJETO-BIA.md`: lá estão as decisões, a situação atual e o que falta.
 
@@ -10,7 +10,7 @@ Agente de atendimento escolar construído com o Davi, etapa por etapa. Antes de 
 - O repositório no GitHub é privado e deve continuar privado.
 
 ## Onde mexer
-- Comportamento da Bia: `bia/instrucoes-bia.md`
+- Comportamento da Samara: `bia/instrucoes-bia.md`
 - Informações da escola: `conhecimento/*.md` (`[PENDENTE]` marca o que a escola ainda não enviou)
 - Chat de teste no Claude: `bia/chat-bia.html`, publicado em https://claude.ai/artifact/LDF9EApTcpAf9Q8qNeTJYu. Depois de mudar instruções ou base, republicar esse artifact enviando `instrucoes-bia.md` e `conhecimento/*.md` como arquivos, nos mesmos caminhos.
 - Site: `public/index.html` (tela) e `src/index.js` (cérebro). Configuração em `wrangler.jsonc`.

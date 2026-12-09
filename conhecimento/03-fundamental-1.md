@@ -9,6 +9,8 @@ Uma fase de grandes descobertas, desafios e conquistas. A proposta une aprendiza
 **Direção:** Prof.ª Erica
 
 ## Horários
+**Turmas:** manhã: 1º A, 2º A e B, 3º A e B, 4º A, 5º A. Tarde: 1º B e C, 2º C, D e E, 3º C e D, 4º B, C e D, 5º B e C.
+
 **Período da manhã**
 - 1º e 2º anos: 7h20 às 11h50
 - 3º, 4º e 5º anos: 7h às 11h30

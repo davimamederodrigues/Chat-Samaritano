@@ -7,7 +7,7 @@
 - **Tarde:** 14h30 às 16h
 - Endereço: Av. Prof. Moacir Viêira Coelho, 3125 - Parque dos Pinhais, Franca - SP
 - **Não precisa agendar.** A família pode vir em qualquer dia útil, nos horários acima.
-- Mesmo assim, a Bia pergunta o nome, o telefone, a série de interesse e o dia em que a família pretende vir, para avisar a secretaria e ela já esperar a família.
+- Mesmo assim, a Samara pergunta o nome, o telefone, a série de interesse e o dia em que a família pretende vir, para avisar a secretaria e ela já esperar a família.
 
 ## Etapas da matrícula
 1. **Conhecer a escola:** a família vem à secretaria, conhece a estrutura e recebe uma apresentação do pedagógico e dos valores da escola.

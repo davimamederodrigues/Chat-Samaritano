@@ -1,7 +1,7 @@
-# Projeto Bia — Agente de atendimento escolar
+# Projeto Samara — Agente de atendimento escolar
 
 Escola com todos os segmentos: Educação Infantil (desde o 1º pré), Ensino Fundamental I e II e Ensino Médio (até o 3º ano).
-Sem N8N: a Bia será código próprio usando a API do Claude.
+Sem N8N: a Samara será código próprio usando a API do Claude.
 
 ## Onde está cada coisa
 
@@ -13,8 +13,10 @@ Sem N8N: a Bia será código próprio usando a API do Claude.
 | Banco de dados | Supabase (projeto do Davi) | Tabelas criadas com `supabase/tabelas.sql` |
 | Chaves (secrets) | Cloudflare > Settings > Variables and Secrets; `.dev.vars` só para rodar localmente | **Nunca** vão para o GitHub |
 
-## Situação atual (01/12/2026)
+## Situação atual (09/12/2026)
 
+- **Nome:** a assistente agora se chama **Samara** (antes, Bia). Os nomes de arquivos e pastas (`bia/`, `instrucoes-bia.md`, `PROJETO-BIA.md`) e o repositório continuam iguais, para não quebrar links.
+- **Segunda chamada de prova:** a Samara já atende o pedido (ver Etapa 5). A planilha real da coordenação ainda não existe. ⏰ **Lembrete para o Davi:** criar a planilha online (ex.: Google Planilhas) para ligarmos a Samara a ela. Por enquanto há a planilha de demonstração no chat de teste e o modelo `planilhas/segunda-chamada-exemplo.csv`.
 - **Em uso:** o chat de teste no Claude (opção sem custo de API). Tem seletor de modelo (Haiku padrão, Sonnet, Opus), 👍/👎 com comentário, salvamento automático das conversas avaliadas (coleção `testes` do artifact) e o botão "Copiar relatório".
   - Para os testadores salvarem, eles precisam ser convidados por e-mail como **Editor** no Share. Senão, usam o "Copiar relatório".
 - **Pausado:** o site no Cloudflare (opção B). O código está pronto e o site foi criado no painel. Para funcionar, faltam os secrets `SENHA_TESTE` e `ANTHROPIC_API_KEY` (pago por uso). `SUPABASE_URL` e `SUPABASE_KEY` são opcionais: sem eles, nada é gravado.
@@ -25,13 +27,13 @@ Sem N8N: a Bia será código próprio usando a API do Claude.
 2. [x] Personalidade: tom de voz, regras e limites
 3. [x] Base de conhecimento: documentos da escola (versão 1, com lacunas)
 3.5 [x] Chat de teste no Claude: https://claude.ai/artifact/LDF9EApTcpAf9Q8qNeTJYu
-     - Instruções da Bia: `bia/instrucoes-bia.md` (as mesmas usadas pelo site)
+     - Instruções da Samara: `bia/instrucoes-bia.md` (as mesmas usadas pelo site)
      - Página: `bia/chat-bia.html`. Ela lê as instruções e a pasta `conhecimento/` publicadas junto com ela. Depois de editar algum desses arquivos, é preciso republicar a página com os arquivos.
 4. [~] Cérebro + site de teste para o cliente (Cloudflare Worker + Supabase + GitHub)
      - Código pronto: `src/`, `public/`, `supabase/tabelas.sql`. Ver README.md.
      - Acesso: senha única de teste (`SENHA_TESTE`) + nome do testador. Cada resposta tem 👍/👎 + comentário.
      - Modelo: `claude-opus-5-5`, esforço `low` (mudar em `wrangler.jsonc`, ex.: `claude-haiku-5-5` para teste barato).
-5. [ ] Ferramentas: registrar interessado, agendar visita, passar para humano
+5. [~] Ferramentas: registrar interessado, passar para humano, segunda chamada
 6. [ ] Testes: conversas simuladas
 7. [ ] Canal: colocar no ar (WhatsApp ou site)
 
@@ -55,24 +57,37 @@ Sem N8N: a Bia será código próprio usando a API do Claude.
 
 ### Etapa 2 — Personalidade
 - **Tom:** acolhedora e próxima. Usa "você" e, de vez em quando, um emoji.
-- **Mensalidades:** a Bia não informa valores. Convida a família para uma visita, onde a escola apresenta a proposta.
+- **Mensalidades:** a Samara não informa valores. Convida a família para uma visita, onde a escola apresenta a proposta.
 - **Passa direto para um humano em casos de:**
   - Reclamações e conflitos
   - Saúde e segurança (acidentes, alergias, bullying, risco)
   - Negociação de dívida (desconto, parcelamento, atraso)
-- **Notas e desempenho:** a Bia não tem acesso a esses dados. Ela explica isso com gentileza e indica a secretaria ou o portal do aluno. *(proposta, falta confirmar)*
+- **Notas e desempenho:** a Samara não tem acesso a esses dados. Ela explica isso com gentileza e indica a secretaria ou o portal do aluno. *(proposta, falta confirmar)*
+
+### Etapa 5 — Segunda chamada de prova (09/12/2026)
+- Fluxo da escola: nome do aluno e série → matérias perdidas → se tem atestado.
+  - **Sem atestado:** R$ 35,00 por prova, pago por Pix (chave CNPJ 47984828000276, Associação Assistencial Presbiteriana Bom Samaritano). A família manda o comprovante pelo chat.
+  - **Com atestado:** sem cobrança. A família manda o atestado pelo chat.
+- A Samara não confere o Pix: quem confere é a coordenação. Ela registra `[SEGUNDA CHAMADA: aluno | série | matérias | situação | valor]`.
+- Essa é a única exceção à regra de não falar valores.
+- **Planilha:** no chat de teste há a "Planilha da coordenação" (demonstração, com "Conferido" e "Copiar planilha"). Modelo de colunas em `planilhas/segunda-chamada-exemplo.csv`. Falta a planilha online real.
+- **Falta da escola:** data/horário das provas de segunda chamada e prazo para pedir.
+- Supabase: para o site gravar esse tipo de registro, rodar `supabase/02-segunda-chamada.sql` uma vez.
 
 ### Etapa 3 — Base de conhecimento (pasta `conhecimento/`)
 - Escola: **Instituto Samaritano de Ensino**, em Franca-SP. A Educação Infantil usa G1 a G5, com data de corte em 31/03.
-- **Preços:** a Bia continua sem informar valores (a tabela 2027 fica fora da base).
-- **Senha padrão do portal:** a Bia pode informar (Samaritano@2026). Redefinição de senha esquecida vai para um humano.
-- **Material incluso ou à parte:** aguardando confirmação da escola. Até lá, a Bia não afirma nada.
-- **Visitas:** sem agendamento. A Bia só coleta os dados para avisar a secretaria.
+- **Preços:** a Samara continua sem informar valores (a tabela 2027 fica fora da base).
+- **Senha padrão do portal:** a Samara pode informar (Samaritano@2026). Redefinição de senha esquecida vai para um humano.
+- **Material incluso ou à parte:** aguardando confirmação da escola. Até lá, a Samara não afirma nada.
+- **Visitas:** sem agendamento. A Samara só coleta os dados para avisar a secretaria.
+
+**Recebido em 09/12/2026:** telefones da secretaria (16) 99648-6082 e do financeiro (16) 99196-4713; turmas, quantidade de salas e turno de cada série (Infantil só à tarde; Fundamental I manhã e tarde; Fundamental II e Médio só de manhã).
 
 **Faltam da escola:**
-- Telefone/WhatsApp da secretaria e do financeiro
-- Apresentação completa do Ensino Médio (horários, coordenação, proposta)
-- Coordenação da Educação Infantil, e se há turma de manhã
+- Apresentação completa do Ensino Médio (horário exato, coordenação, proposta). Já se sabe que é só de manhã.
+- Coordenação da Educação Infantil
 - Calendário escolar 2027 (férias, recessos, eventos)
 - Grade por turma: dia da Educação Física, horários do GAPE e dos plantões de dúvidas
 - Horário de saída do 4º/5º ano da tarde na segunda-feira
+- Material didático: incluso ou à parte
+- Segunda chamada: data/horário das provas e prazo para pedir

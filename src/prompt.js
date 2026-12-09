@@ -1,4 +1,4 @@
-// Monta as instruções fixas da Bia: personalidade + base de conhecimento.
+// Monta as instruções fixas da Samara: personalidade + base de conhecimento.
 // Para mudar o comportamento, edite os arquivos .md. Este arquivo não precisa mudar.
 import instrucoes from "../bia/instrucoes-bia.md";
 import escolaGeral from "../conhecimento/01-escola-geral.md";
@@ -10,10 +10,11 @@ import contraturno from "../conhecimento/06-contraturno-integral.md";
 import matricula from "../conhecimento/07-matricula-e-visitas.md";
 import financeiro from "../conhecimento/08-financeiro-e-portal.md";
 import perguntas from "../conhecimento/09-perguntas-frequentes.md";
+import segundaChamada from "../conhecimento/10-segunda-chamada.md";
 
 const base = [
   escolaGeral, educacaoInfantil, fundamental1, fundamental2, ensinoMedio,
-  contraturno, matricula, financeiro, perguntas,
+  contraturno, matricula, financeiro, perguntas, segundaChamada,
 ].join("\n\n---\n\n");
 
 // Texto estável: fica em cache na API do Claude, o que deixa cada mensagem mais barata e rápida.

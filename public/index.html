@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Bia — Teste de Conversa</title>
+<title>Samara — Teste de Conversa</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Figtree:wght@400;500;600&display=swap">
 <style>
@@ -92,6 +92,7 @@ button, input, textarea { font: inherit; color: inherit; }
 .events li { font-size: 13px; padding: 8px 10px; border-radius: 8px; }
 .events li.lead { background: var(--good-bg); color: var(--good); }
 .events li.hand { background: var(--warn-bg); color: var(--warn); }
+.tag.sc, .events li.sc { background: var(--bubble-me); color: var(--accent); }
 .events b { display: block; font-size: 11.5px; letter-spacing: .04em; text-transform: uppercase; }
 .empty { color: var(--muted); font-size: 13px; margin: 0; }
 </style>
@@ -100,7 +101,7 @@ button, input, textarea { font: inherit; color: inherit; }
 
 <section class="login" id="telaLogin">
   <form id="formLogin">
-    <h1>Teste da Bia</h1>
+    <h1>Teste da Samara</h1>
     <p>Assistente de atendimento do Instituto Samaritano.</p>
     <label for="nome">Seu nome
       <input id="nome" autocomplete="name" required maxlength="80" placeholder="Ex.: Ana, da secretaria">
@@ -114,11 +115,11 @@ button, input, textarea { font: inherit; color: inherit; }
 </section>
 
 <div class="wrap" id="telaApp" hidden>
-  <section class="chat" aria-label="Conversa com a Bia">
+  <section class="chat" aria-label="Conversa com a Samara">
     <header class="chat-head">
-      <div class="avatar" aria-hidden="true">B</div>
+      <div class="avatar" aria-hidden="true">S</div>
       <div class="who">
-        <h1>Bia</h1>
+        <h1>Samara</h1>
         <p id="subtitulo">Instituto Samaritano de Ensino · ambiente de teste</p>
       </div>
       <button id="reset" class="ghost" type="button">Nova conversa</button>
@@ -141,8 +142,8 @@ button, input, textarea { font: inherit; color: inherit; }
       <div class="scen" id="scen"></div>
     </div>
     <div class="card">
-      <h2>O que a Bia registrou</h2>
-      <p class="sub">Interessados e encaminhamentos desta conversa.</p>
+      <h2>O que a Samara registrou</h2>
+      <p class="sub">Interessados, encaminhamentos e pedidos de segunda chamada desta conversa.</p>
       <ul class="events" id="events"></ul>
       <p class="empty" id="noevents">Nada ainda.</p>
     </div>
@@ -211,11 +212,16 @@ function addRow(cls, text) {
   return { row, msg };
 }
 
-// Separa as linhas de sistema [INTERESSADO: ...] / [ENCAMINHADO: ...] do texto visível
+// Separa as linhas de sistema [INTERESSADO: ...] / [ENCAMINHADO: ...] / [SEGUNDA CHAMADA: ...] do texto visível
+const TIPOS = {
+  "INTERESSADO": { cls: "lead", aviso: "Interessado registrado: ", titulo: "Interessado" },
+  "ENCAMINHADO": { cls: "hand", aviso: "Encaminhado: ", titulo: "Encaminhamento" },
+  "SEGUNDA CHAMADA": { cls: "sc", aviso: "Segunda chamada registrada: ", titulo: "Segunda chamada" },
+};
 function split(text) {
   const tags = [];
-  const clean = text.replace(/^\s*`?\[(INTERESSADO|ENCAMINHADO):\s*([^\]]*)\]`?\s*$/gim, (_, kind, body) => {
-    tags.push({ lead: kind.toUpperCase() === "INTERESSADO", body: body.trim() });
+  const clean = text.replace(/^\s*`?\[(INTERESSADO|ENCAMINHADO|SEGUNDA\s+CHAMADA):\s*([^\]]*)\]`?\s*$/gim, (_, kind, body) => {
+    tags.push({ ...TIPOS[kind.toUpperCase().replace(/\s+/g, " ")], body: body.trim() });
     return "";
   }).trim();
   return { clean, tags };
@@ -224,11 +230,11 @@ function split(text) {
 function mostrarTags(msg, tags) {
   for (const t of tags) {
     const s = document.createElement("span");
-    s.className = "tag " + (t.lead ? "lead" : "hand");
-    s.textContent = (t.lead ? "Interessado registrado: " : "Encaminhado: ") + t.body;
+    s.className = "tag " + t.cls;
+    s.textContent = t.aviso + t.body;
     msg.append(s);
-    const li = document.createElement("li"); li.className = t.lead ? "lead" : "hand";
-    const b = document.createElement("b"); b.textContent = t.lead ? "Interessado" : "Encaminhamento";
+    const li = document.createElement("li"); li.className = t.cls;
+    const b = document.createElement("b"); b.textContent = t.titulo;
     li.append(b, document.createTextNode(t.body));
     $("events").append(li); $("noevents").hidden = true;
   }
@@ -261,7 +267,7 @@ function addRating(row, mensagemId) {
     nota = n;
     up.setAttribute("aria-pressed", String(n === 1));
     down.setAttribute("aria-pressed", String(n === -1));
-    txt.placeholder = n === 1 ? "Algum comentário? (opcional)" : "O que estava errado? Como a Bia deveria ter respondido?";
+    txt.placeholder = n === 1 ? "Algum comentário? (opcional)" : "O que estava errado? Como a Samara deveria ter respondido?";
     form.hidden = false;
     enviar(txt.value.trim());
     if (n === -1) txt.focus();
@@ -279,7 +285,7 @@ async function send(text) {
   addRow("me", text);
   turns.push({ role: "user", content: text });
   const { row, msg } = addRow("bia", "");
-  msg.innerHTML = '<span class="thinking">Bia está digitando…</span>';
+  msg.innerHTML = '<span class="thinking">Samara está digitando…</span>';
   let reply = "";
   try {
     const r = await api("chat", { conversaId, mensagens: turns });
@@ -303,7 +309,7 @@ async function send(text) {
     if (mensagemId) addRating(row, mensagemId);
   } catch {
     row.remove(); turns.pop();
-    addNote("A Bia não conseguiu responder agora. Tente enviar de novo.", true);
+    addNote("A Samara não conseguiu responder agora. Tente enviar de novo.", true);
   } finally {
     busy = false; sendBtn.disabled = false;
     log.scrollTop = log.scrollHeight; box.focus();
@@ -313,7 +319,7 @@ async function send(text) {
 function reset() {
   turns = []; conversaId = crypto.randomUUID();
   log.textContent = ""; $("events").textContent = ""; $("noevents").hidden = false;
-  addNote("Nova conversa de teste. A Bia não envia nada para ninguém: os registros aparecem só no painel ao lado.");
+  addNote("Nova conversa de teste. A Samara não envia nada para ninguém: os registros aparecem só no painel ao lado.");
 }
 
 for (const [m, label] of SCENARIOS) {
