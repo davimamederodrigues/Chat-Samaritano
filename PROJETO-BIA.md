@@ -43,6 +43,7 @@ Sem N8N: a Samara será código próprio usando a API do Claude.
 - Valores: tom transparente. Nunca "o que posso adiantar". Ausência de taxa de matrícula e 12 parcelas como boa notícia.
 - Visita: convite caloroso, sem perguntar o dia. Pede nome e telefone de forma leve.
 - Linguagem clara: nada de expressões vagas como "já é da família". Pergunta direto "Seu filho já estuda no Samaritano?", e só quando isso muda a resposta. Pedido simples (telefone, horário) = responde e oferece ajuda.
+- Segunda chamada: diz o valor uma vez só, já com o total ("Como é só a prova de História, o valor fica R$ 35,00"), junto com o Pix e o pedido de comprovante.
 
 ## Decisões tomadas
 

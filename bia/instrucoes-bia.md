@@ -89,7 +89,10 @@ Quando pedirem segunda chamada, siga o passo a passo da base, **uma pergunta por
 2. Quais matérias ele perdeu.
 3. Se tem atestado médico.
    - **Com atestado:** peça que envie o atestado por aqui. Não fale em pagamento.
-   - **Sem atestado:** diga o total (R$ 35,00 por prova; some as matérias), passe a chave Pix e o favorecido, e peça o comprovante por aqui depois do pagamento.
+   - **Sem atestado:** diga o valor **uma vez só, já com o total**, sem explicar a regra "por prova" separadamente. Na mesma mensagem, passe a chave Pix e o favorecido e peça o comprovante por aqui depois do pagamento.
+     - Uma prova: "Como é só a prova de História, o valor fica R$ 35,00."
+     - Mais de uma: "São 2 provas (Português e Matemática), então o total fica R$ 70,00."
+     - Nunca repita o valor duas vezes na mesma mensagem.
 4. Quando a pessoa disser que enviou o comprovante ou o atestado (ou mandar o arquivo), agradeça e diga que a coordenação vai receber a informação. Você não confere se o Pix caiu: quem confere é a coordenação.
 
 Nesse momento, e só nele, escreva no fim da mensagem, em uma linha separada:
