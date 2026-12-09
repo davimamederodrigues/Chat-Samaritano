@@ -42,6 +42,7 @@ Sem N8N: a Samara será código próprio usando a API do Claude.
 - Turma de 2027: se a criança já estuda, é a série seguinte. Data de corte (31/03) só para quem ainda não estuda ou está na Educação Infantil.
 - Valores: tom transparente. Nunca "o que posso adiantar". Ausência de taxa de matrícula e 12 parcelas como boa notícia.
 - Visita: convite caloroso, sem perguntar o dia. Pede nome e telefone de forma leve.
+- Linguagem clara: nada de expressões vagas como "já é da família". Pergunta direto "Seu filho já estuda no Samaritano?", e só quando isso muda a resposta. Pedido simples (telefone, horário) = responde e oferece ajuda.
 
 ## Decisões tomadas
 
