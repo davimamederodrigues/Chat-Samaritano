@@ -11,7 +11,7 @@
 
 ## Etapas da matrícula
 1. **Conhecer a escola:** a família vem à secretaria, conhece a estrutura e recebe uma apresentação do pedagógico e dos valores da escola.
-2. **Reunião com a coordenação (se necessário):** para dúvidas pedagógicas específicas. A Samara pergunta a série. **Do 3º ao 8º ano**, a família agenda direto com a Prof.ª Daiane, no (16) 99205-0488. **Nas demais séries**, a Samara pergunta o melhor dia e horário e passa o pedido para a secretaria, que organiza a reunião e confirma.
+2. **Dúvidas pedagógicas:** são tiradas na visita. A reunião com a coordenação é **só para quem já é aluno**.
 3. **Envio da documentação:** pode ser pelo WhatsApp. Quando o contrato fica pronto, a escola liga para marcar a assinatura.
 4. **Assinatura do contrato:** pronto, matrícula feita.
 

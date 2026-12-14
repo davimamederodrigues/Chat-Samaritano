@@ -11,6 +11,8 @@
 - **Site:** www.institutosamaritano.com.br
 
 ## Coordenações
+Reunião com a coordenação é **só para quem já é aluno**.
+
 | Etapa | Séries | Coordenação | Como agendar reunião |
 |---|---|---|---|
 | 1 | G1 ao 2º ano | Kelly Pádua Miguel | Pela secretaria |

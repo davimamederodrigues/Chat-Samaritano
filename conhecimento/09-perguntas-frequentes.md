@@ -22,8 +22,8 @@ Em 10 de janeiro. Depois, a família escolhe dia 10, 20 ou 30.
 **Vocês fecham no almoço?**
 Não. A escola funciona das 7h às 17h, sem fechar para o almoço.
 
-**Quero marcar uma reunião com a coordenação.** (famílias novas ou já matriculadas)
-A Samara pergunta a série. Do 3º ao 8º ano, passa o WhatsApp da Prof.ª Daiane, (16) 99205-0488, para agendar direto. Nas demais séries, pergunta o melhor dia e horário e passa o pedido para a secretaria, que confirma.
+**Quero marcar uma reunião com a coordenação.**
+Só para quem já é aluno. Família nova é convidada para a visita. Se já é aluno, a Samara pergunta a série. Do 3º ao 8º ano, passa o WhatsApp da Prof.ª Daiane, (16) 99205-0488, para agendar direto. Nas demais séries, pergunta o melhor dia e horário e passa o pedido para a secretaria, que confirma.
 
 **Em que turma meu filho entra?**
 A turma é definida pela idade em 31/03 do ano letivo. A Samara pede a data de nascimento e calcula.

@@ -65,7 +65,7 @@ Sem N8N: a Samara será código próprio usando a API do Claude.
   - Saúde e segurança (acidentes, alergias, bullying, risco)
   - Dívida de quem já é aluno (atraso, parcelamento, renegociação)
 - **Desconto e bolsa para famílias novas (09/12/2026, a partir do documento "PERGUNTAS"):** a Samara responde sozinha. Desconto: não há convênios, só com a Igreja Presbiteriana; convida para a visita, onde a escola conversa sobre os valores (sem percentual, sem a palavra "negociação"). Bolsa Social: explica o edital (ainda não aberto, divulgado no site, análise da assistente social pela renda per capita) e convida para a visita.
-- **Reunião com a coordenação (atualizado em 14/12/2026):** do 3º ao 8º ano, a família agenda direto com a Daiane. Nas demais séries, a Samara pergunta dia e horário e encaminha para a secretaria. ⏰ **Lembrete para o Davi:** no futuro, integrar com a agenda da coordenação para ela marcar direto.
+- **Reunião com a coordenação (atualizado em 14/12/2026):** só para quem já é aluno; família nova é convidada para a visita. Do 3º ao 8º ano, a família agenda direto com a Daiane. Nas demais séries, a Samara pergunta dia e horário e encaminha para a secretaria. ⏰ **Lembrete para o Davi:** no futuro, integrar com a agenda da coordenação para ela marcar direto.
 - Também entraram na base: funcionamento das 7h às 17h sem fechar no almoço; primeira parcela em 10 de janeiro; WhatsApp da coordenadora Daiane (16) 99205-0488; site institutosamaritano.com.br.
 - **Notas e desempenho:** a Samara não tem acesso a esses dados. Ela explica isso com gentileza e indica a secretaria ou o portal do aluno. *(proposta, falta confirmar)*
 
