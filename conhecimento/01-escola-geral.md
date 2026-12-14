@@ -6,9 +6,18 @@
 - **Direção:** Prof.ª Erica
 - **Telefone / WhatsApp da secretaria:** (16) 99648-6082
 - **Telefone / WhatsApp do financeiro:** (16) 99196-4713
-- **WhatsApp da coordenadora Daiane Falleiros** (3º ao 5º ano e 6º ao 8º ano): (16) 99205-0488
+- **WhatsApp da coordenadora Daiane Falleiros** (3º ao 8º ano): (16) 99205-0488
 - **Horário de funcionamento:** das 7h às 17h, sem fechar para o almoço
 - **Site:** www.institutosamaritano.com.br
+
+## Coordenações
+| Etapa | Séries | Coordenação | Como agendar reunião |
+|---|---|---|---|
+| 1 | G1 ao 2º ano | Kelly Pádua Miguel | Pela secretaria |
+| 2 | 3º ao 8º ano | Daiane Falleiros | Direto com ela: (16) 99205-0488 |
+| 3 | 9º ano à 3ª série do Ensino Médio | Márcio e Kaka (são dois coordenadores) | Pela secretaria |
+
+Kelly, Márcio e Kaka não têm contato direto para as famílias. A secretaria, (16) 99648-6082, faz o meio de campo e organiza as reuniões.
 
 ## Filosofia institucional — "Revelar Vocações"
 A proposta pedagógica é uma jornada de cerca de 17 anos, da Educação Infantil ao Ensino Médio. Ela une formação acadêmica, desenvolvimento socioemocional e confessionalidade cristã.

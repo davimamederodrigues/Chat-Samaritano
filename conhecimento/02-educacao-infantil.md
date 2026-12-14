@@ -8,7 +8,7 @@
 | G4 | 4 anos |
 | G5 | 5 anos |
 
-**Coordenação:** [PENDENTE]
+**Coordenação:** Prof.ª Kelly Pádua Miguel (reuniões são organizadas pela secretaria)
 **Direção:** Prof.ª Erica
 
 ## Horário e rotina (período da tarde)

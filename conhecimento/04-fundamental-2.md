@@ -4,7 +4,7 @@ Uma etapa de autonomia, amadurecimento e preparação para o futuro. Os alunos s
 
 **Coordenação:**
 - 6º ao 8º ano: Prof.ª Daiane Falleiros
-- 9º ano: coordenação da Etapa 3 (nomes [PENDENTE]). Não passar o contato da Prof.ª Daiane; encaminhar para a secretaria.
+- 9º ano: Márcio e Kaka (reuniões são organizadas pela secretaria)
 **Direção:** Prof.ª Erica
 
 ## Horário

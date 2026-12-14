@@ -65,7 +65,7 @@ Sem N8N: a Samara será código próprio usando a API do Claude.
   - Saúde e segurança (acidentes, alergias, bullying, risco)
   - Dívida de quem já é aluno (atraso, parcelamento, renegociação)
 - **Desconto e bolsa para famílias novas (09/12/2026, a partir do documento "PERGUNTAS"):** a Samara responde sozinha. Desconto: não há convênios, só com a Igreja Presbiteriana; convida para a visita, onde a escola conversa sobre os valores (sem percentual, sem a palavra "negociação"). Bolsa Social: explica o edital (ainda não aberto, divulgado no site, análise da assistente social pela renda per capita) e convida para a visita.
-- **Reunião com a coordenação:** a Samara pergunta o melhor dia e horário e encaminha para a coordenação, que confirma. ⏰ **Lembrete para o Davi:** no futuro, integrar com a agenda da coordenação para ela marcar direto.
+- **Reunião com a coordenação (atualizado em 14/12/2026):** do 3º ao 8º ano, a família agenda direto com a Daiane. Nas demais séries, a Samara pergunta dia e horário e encaminha para a secretaria. ⏰ **Lembrete para o Davi:** no futuro, integrar com a agenda da coordenação para ela marcar direto.
 - Também entraram na base: funcionamento das 7h às 17h sem fechar no almoço; primeira parcela em 10 de janeiro; WhatsApp da coordenadora Daiane (16) 99205-0488; site institutosamaritano.com.br.
 - **Notas e desempenho:** a Samara não tem acesso a esses dados. Ela explica isso com gentileza e indica a secretaria ou o portal do aluno. *(proposta, falta confirmar)*
 
@@ -90,10 +90,8 @@ Sem N8N: a Samara será código próprio usando a API do Claude.
 
 **Faltam da escola:**
 - Apresentação completa do Ensino Médio (horário exato, coordenação, proposta). Já se sabe que é só de manhã.
-- Coordenação da Educação Infantil
 - Data de volta às aulas em agosto (o calendário diz 03/08, mas a contagem de dias letivos inclui 02/08)
-- Nomes e contatos dos coordenadores da Etapa 3, e datas de reunião de pais das outras etapas
-- Confirmar se a coordenadora Daiane cuida só até o 8º ano
+- Datas de reunião de pais das Etapas 1 e 2
 - Grade por turma: dia da Educação Física, horários do GAPE e dos plantões de dúvidas
 - Horário de saída do 4º/5º ano da tarde na segunda-feira
 - Material didático: incluso ou à parte
@@ -102,3 +100,5 @@ Sem N8N: a Samara será código próprio usando a API do Claude.
 **Recebido em 14/12/2026:** calendário escolar 2027, férias de julho (30/06 a 29/07), reunião pedagógica em 30/07 e reuniões de pais da Etapa 3. Está em `conhecimento/11-calendario-2027.md`. A tabela de feriados do documento original tem erros (Carnaval como 16 a 18/02 e 15/11 como sexta-feira); valeram a grade e o texto (08 a 10/02; 15/11 é segunda).
 
 **Etapa 3 (14/12/2026):** divisão de coordenação do 9º ano à 3ª série do Ensino Médio.
+
+**Coordenações (14/12/2026):** Etapa 1 (G1 ao 2º ano): Kelly. Etapa 2 (3º ao 8º ano): Daiane, com contato direto. Etapa 3 (9º ano ao Ensino Médio): Márcio e Kaka. Kelly, Márcio e Kaka são atendidos por meio da secretaria.
