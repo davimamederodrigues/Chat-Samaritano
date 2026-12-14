@@ -102,3 +102,5 @@ Sem N8N: a Samara será código próprio usando a API do Claude.
 **Etapa 3 (14/12/2026):** divisão de coordenação do 9º ano à 3ª série do Ensino Médio.
 
 **Coordenações (14/12/2026):** Etapa 1 (G1 ao 2º ano): Kelly. Etapa 2 (3º ao 8º ano): Daiane, com contato direto. Etapa 3 (9º ano ao Ensino Médio): Márcio e Kaka. Kelly, Márcio e Kaka são atendidos por meio da secretaria.
+
+**Ajustes após testes em lote (14/12/2026):** respostas sem asteriscos; interessado só é registrado com nome e telefone; procedimentos que não estão na base não são sugeridos, só encaminhados.

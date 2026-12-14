@@ -136,7 +136,12 @@ async function registrar(env, d) {
     },
   ]);
 
-  const registros = [...d.resposta.matchAll(REGISTRO_RE)].map(([, tipo, conteudo]) => ({
+  const registros = [...d.resposta.matchAll(REGISTRO_RE)].filter(([, tipo, conteudo]) => {
+    // Interessado só vale com nome e telefone
+    if (tipo.toUpperCase() !== "INTERESSADO") return true;
+    const [nome, fone] = conteudo.split("|").map((c) => c.trim().toLowerCase());
+    return nome && nome !== "a definir" && (fone || "").replace(/\D/g, "").length >= 8;
+  }).map(([, tipo, conteudo]) => ({
     conversa_id: d.conversaId,
     mensagem_id: d.mensagemId,
     tipo: TIPO_REGISTRO[tipo.toUpperCase().replace(/\s+/g, " ")],

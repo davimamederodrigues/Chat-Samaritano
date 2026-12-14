@@ -235,12 +235,18 @@ const TIPOS = {
   "SEGUNDA CHAMADA": { cls: "sc", tipo: "segunda_chamada", aviso: "Segunda chamada registrada: ", titulo: "Segunda chamada" },
 };
 const TITULO_TIPO = Object.fromEntries(Object.values(TIPOS).map((t) => [t.tipo, t.titulo]));
+// Interessado só vale com nome e telefone
+function semContato(body) {
+  const [nome, fone] = body.split("|").map((c) => c.trim().toLowerCase());
+  return !nome || nome === "a definir" || !/\d{8}/.test((fone || "").replace(/\D/g, ""));
+}
 function split(text) {
   const tags = [];
   const clean = text.replace(/^\s*`?\[(INTERESSADO|ENCAMINHADO|SEGUNDA\s+CHAMADA):\s*([^\]]*)\]`?\s*$/gim, (_, kind, body) => {
+    if (kind.toUpperCase() === "INTERESSADO" && semContato(body)) return "";
     tags.push({ ...TIPOS[kind.toUpperCase().replace(/\s+/g, " ")], body: body.trim() });
     return "";
-  }).trim();
+  }).replace(/\*+([^*\n]+)\*+/g, "$1").trim();
   return { clean, tags };
 }
 
