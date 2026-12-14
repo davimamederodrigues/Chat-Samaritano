@@ -2,7 +2,9 @@
 
 Uma etapa de autonomia, amadurecimento e preparação para o futuro. Os alunos são incentivados a ter protagonismo, pensamento crítico, responsabilidade e autonomia.
 
-**Coordenação:** Prof.ª Daiane Falleiros
+**Coordenação:**
+- 6º ao 8º ano: Prof.ª Daiane Falleiros
+- 9º ano: coordenação da Etapa 3 (nomes [PENDENTE]). Não passar o contato da Prof.ª Daiane; encaminhar para a secretaria.
 **Direção:** Prof.ª Erica
 
 ## Horário

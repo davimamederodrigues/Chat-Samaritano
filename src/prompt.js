@@ -11,10 +11,11 @@ import matricula from "../conhecimento/07-matricula-e-visitas.md";
 import financeiro from "../conhecimento/08-financeiro-e-portal.md";
 import perguntas from "../conhecimento/09-perguntas-frequentes.md";
 import segundaChamada from "../conhecimento/10-segunda-chamada.md";
+import calendario from "../conhecimento/11-calendario-2027.md";
 
 const base = [
   escolaGeral, educacaoInfantil, fundamental1, fundamental2, ensinoMedio,
-  contraturno, matricula, financeiro, perguntas, segundaChamada,
+  contraturno, matricula, financeiro, perguntas, segundaChamada, calendario,
 ].join("\n\n---\n\n");
 
 // Texto estável: fica em cache na API do Claude, o que deixa cada mensagem mais barata e rápida.

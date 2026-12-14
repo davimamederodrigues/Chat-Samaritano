@@ -34,8 +34,9 @@ Sem as informações abaixo, a Samara não consegue responder. Por enquanto, ela
 - Em que dia é a Educação Física da turma? [PENDENTE — grade de aulas por turma]
 - Qual o horário do GAPE? [PENDENTE]
 - Qual o horário do plantão de dúvidas de cada matéria? [PENDENTE — varia por matéria e série]
-- Quando são as férias de julho? [PENDENTE — calendário 2027]
-- Quando é a "semana do saco cheio"? [PENDENTE — calendário 2027]
+- Quando são as férias de julho? De 30/06 a 29/07. Ver 11-calendario-2027.md
+- Quando é a "semana do saco cheio"? De 11 a 15/10. Ver 11-calendario-2027.md
+- Quando é a reunião de pais? Só temos as datas do 9º ano ao Ensino Médio (Etapa 3). Ver 11-calendario-2027.md
 - Eventos (horário de saída, roupa, programação)? [PENDENTE — muda por evento e por série]
 - Como tiro a segunda via do boleto ou o Pix? Ver 08-financeiro-e-portal.md
 - Esqueci a senha do portal. Encaminhar para um humano.

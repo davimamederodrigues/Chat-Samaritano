@@ -6,7 +6,7 @@
 - **Direção:** Prof.ª Erica
 - **Telefone / WhatsApp da secretaria:** (16) 99648-6082
 - **Telefone / WhatsApp do financeiro:** (16) 99196-4713
-- **WhatsApp da coordenadora Daiane Falleiros** (3º ao 5º ano e Fundamental II): (16) 99205-0488
+- **WhatsApp da coordenadora Daiane Falleiros** (3º ao 5º ano e 6º ao 8º ano): (16) 99205-0488
 - **Horário de funcionamento:** das 7h às 17h, sem fechar para o almoço
 - **Site:** www.institutosamaritano.com.br
 

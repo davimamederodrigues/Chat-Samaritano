@@ -91,8 +91,14 @@ Sem N8N: a Samara será código próprio usando a API do Claude.
 **Faltam da escola:**
 - Apresentação completa do Ensino Médio (horário exato, coordenação, proposta). Já se sabe que é só de manhã.
 - Coordenação da Educação Infantil
-- Calendário escolar 2027 (férias, recessos, eventos)
+- Data de volta às aulas em agosto (o calendário diz 03/08, mas a contagem de dias letivos inclui 02/08)
+- Nomes e contatos dos coordenadores da Etapa 3, e datas de reunião de pais das outras etapas
+- Confirmar se a coordenadora Daiane cuida só até o 8º ano
 - Grade por turma: dia da Educação Física, horários do GAPE e dos plantões de dúvidas
 - Horário de saída do 4º/5º ano da tarde na segunda-feira
 - Material didático: incluso ou à parte
 - Segunda chamada: data/horário das provas e prazo para pedir
+
+**Recebido em 14/12/2026:** calendário escolar 2027, férias de julho (30/06 a 29/07), reunião pedagógica em 30/07 e reuniões de pais da Etapa 3. Está em `conhecimento/11-calendario-2027.md`. A tabela de feriados do documento original tem erros (Carnaval como 16 a 18/02 e 15/11 como sexta-feira); valeram a grade e o texto (08 a 10/02; 15/11 é segunda).
+
+**Etapa 3 (14/12/2026):** divisão de coordenação do 9º ano à 3ª série do Ensino Médio.
