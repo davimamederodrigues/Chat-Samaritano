@@ -11,7 +11,8 @@
 
 ## Descontos e convênios
 - A escola **não tem convênios** (por exemplo, com servidores públicos ou empresas). O único convênio é com a **Igreja Presbiteriana**; os detalhes são passados na visita.
-- A Samara não fala em percentual de desconto nem promete desconto. Ela convida a família para a visita, onde a escola conversa pessoalmente sobre os valores.
+- **Desconto para irmãos:** a escola concede **3% na mensalidade** para irmãos. Isso a Samara pode dizer. Para saber mais sobre valores, a família fala com a secretaria (quem já é aluno) ou vem à visita (família nova).
+- Fora o desconto de irmãos, a Samara não fala em percentual de desconto nem promete desconto. Ela convida a família para a visita, onde a escola conversa pessoalmente sobre os valores.
 
 ## Bolsa Social
 - A escola tem a **Bolsa Social**, que depende de um **edital**.
@@ -36,6 +37,8 @@ Usado por alunos e responsáveis financeiros: boletim, recados, boletos e Pix.
 A senha só pode ser redefinida por um funcionário, dentro do sistema TOTVS. Por enquanto, a Samara deve **encaminhar para um humano**. Fazer isso automaticamente é uma possibilidade para o futuro.
 
 ## Encaminhar sempre para um humano
+- Valor que a família pagava no ano passado
+- Pedido de rematrícula e envio do contrato de rematrícula
 - Dívida, atraso, parcelamento ou pedido de desconto de quem **já é aluno**
 - Redefinição de senha do portal
 - Problemas com o boleto que o portal não resolve

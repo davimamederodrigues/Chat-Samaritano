@@ -39,5 +39,19 @@
 - Comprovante de residência
 - Comprovante de renda
 
+## Vacina atrasada
+Se a vacina do aluno estiver atrasada, a família pode enviar a documentação normalmente para a matrícula continuar. Depois de atualizar a vacina, pede-se uma foto da carteirinha de vacinação atualizada.
+
+## Edital de matrícula
+- O edital e o link disponíveis até agora são **somente para renovação** de matrícula dos alunos atuais.
+- Para alunos novos, é preciso aguardar um novo edital e a liberação do link de preenchimento. Ainda não há data, porque depende da liberação do MEC.
+
+## Cancelamento
+- Para cancelar o ensino regular, o **responsável financeiro** precisa ir à secretaria assinar o termo de cancelamento.
+- [PENDENTE — como cancelar atividades extras, como o ballet]
+
+## Renovação de matrícula
+- [PENDENTE — a escola vai enviar a lista atualizada de alunos que renovaram, para a Samara confirmar se a matrícula foi feita. Antes de usar a lista, definir como proteger os dados (LGPD).]
+
 ## Dados para a matrícula
 Para a mãe, o pai e o responsável financeiro: nome, telefone, profissão, empresa, e-mail e estado civil.

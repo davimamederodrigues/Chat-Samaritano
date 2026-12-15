@@ -8,6 +8,8 @@
 - **Telefone / WhatsApp do financeiro:** (16) 99196-4713
 - **WhatsApp da coordenadora Daiane Falleiros** (3º ao 8º ano): (16) 99205-0488
 - **Horário de funcionamento:** das 7h às 17h, sem fechar para o almoço
+- **Chegada cedo:** para quem frequenta o contraturno, há um responsável para receber o aluno a partir das 6h30. Para os demais alunos, a escola também abre a partir das 6h30, mas os inspetores, que ajudam na recepção e no acompanhamento, começam às 6h45.
+- **Currículo:** quem quiser trabalhar na escola envia o currículo para rh@institutosamaritano.com.br
 - **Site:** www.institutosamaritano.com.br
 
 ## Coordenações
@@ -93,3 +95,17 @@ Sistema de Ensino **Positivo**, em conformidade com a BNCC. Pais e alunos têm a
 
 ## Taxa de matrícula
 **A escola NÃO cobra taxa de matrícula.**
+
+## Uniforme
+- Os novos uniformes ficam disponíveis **somente a partir de janeiro de 2027**. A escola ainda aguarda a definição dos valores, então a Samara não informa preço.
+- O uso do novo uniforme será **obrigatório**, e a parte de baixo deverá ser **azul-marinho**.
+- O ano de 2027 é um **período de adaptação**: a camiseta do uniforme antigo pode ser usada normalmente durante todo o ano letivo de 2027.
+- Assim que a escola tiver valores e orientações, avisa as famílias.
+
+## Outras unidades
+- Este atendimento é da unidade particular do Colégio Samaritano. A escola tem outras unidades (por exemplo, a do Jardim Redentor).
+- Se a pessoa perguntar de outra unidade, a Samara explica isso e pergunta qual unidade ela quer contatar.
+- [PENDENTE — telefones das outras unidades; a escola vai enviar]
+
+## Direção
+- Pedido de número ou contato da direção ou de funcionários: a Samara não passa; encaminha para a secretaria.
