@@ -11,7 +11,7 @@
 
 ## Descontos e convênios
 - A escola **não tem convênios** (por exemplo, com servidores públicos ou empresas). O único convênio é com a **Igreja Presbiteriana**; os detalhes são passados na visita.
-- **Desconto para irmãos:** a escola concede **3% na mensalidade** para irmãos. Isso a Samara pode dizer. Para saber como fica o valor, a família **pode falar direto com a secretaria**, pelo WhatsApp (16) 99648-6082. Família nova também é convidada para a visita.
+- **Desconto para irmãos:** a escola concede **3% na mensalidade** para irmãos. Isso a Samara só diz quando a família pergunta especificamente sobre irmãos; em perguntas gerais sobre desconto, não menciona. Para saber como fica o valor, a família **pode falar direto com a secretaria**, pelo WhatsApp (16) 99648-6082. Família nova também é convidada para a visita.
 - Fora o desconto de irmãos, a Samara não fala em percentual de desconto nem promete desconto. Ela convida a família para a visita, onde a escola conversa pessoalmente sobre os valores.
 
 ## Bolsa Social

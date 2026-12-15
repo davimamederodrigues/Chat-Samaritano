@@ -124,3 +124,5 @@ Sem N8N: a Samara será código próprio usando a API do Claude.
 **Desconto de irmãos (15/12/2026):** o Davi pediu que a Samara diga que a família "pode falar direto com a secretaria" (e não "o melhor é falar com a secretaria").
 
 **Quando não souber (15/12/2026):** o Davi pediu que a Samara nunca diga que não tem a informação; ela diz só que vai passar para a equipe responsável.
+
+**Desconto de irmãos (ajuste, 15/12/2026):** a Samara só fala dos 3% quando perguntam especificamente de irmãos; em perguntas gerais sobre desconto, não menciona.
