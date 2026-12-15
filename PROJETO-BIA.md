@@ -106,3 +106,11 @@ Sem N8N: a Samara será código próprio usando a API do Claude.
 **Ajustes após testes em lote (14/12/2026):** respostas sem asteriscos; interessado só é registrado com nome e telefone; procedimentos que não estão na base não são sugeridos, só encaminhados.
 
 **Recesso de fim de ano (15/12/2026):** a Samara não fala de recesso nem de planejamento da equipe em janeiro; a secretaria atende normalmente nesse período. Retirado de `conhecimento/11-calendario-2027.md`.
+
+**Integração com o WorkChat (15/12/2026):** a escola usa o WorkChat (Worknow) no WhatsApp. Duas opções estudadas:
+- **Caminho A (preferido):** agente de IA do próprio WorkChat (Configurações > IA > Agentes). Instruções vão na aba Prompt e a base na aba Documentos. Hoje a conta da escola está **sem licença** para esse recurso; falta pedir a liberação ao suporte do Worknow (e o custo). A chave da API do Claude deve ser criada na conta da escola e colada direto no WorkChat, nunca no chat.
+- **Caminho B (reserva):** a Samara por fora, via API de parceiros (Swagger em institutosamaritano-api.worknow.chat/api-docs). Tem webhooks, envio de mensagem, "mensagem com redirecionamento" para departamento, campos personalizados e tags de contato, fechamento de ticket. Permitiria planilha e agenda dos coordenadores. Ainda não testado: formato do webhook e como a transferência aparece para a secretaria.
+- Teste de leitura feito: o token de teste funcionou (código 200). **Esse token apareceu no chat e deve ser trocado por um novo.** Nenhum token é guardado neste arquivo.
+- Departamentos no WorkChat: Secretaria, (16) 99648-6082, e Financeiro, (16) 99196-4713, ambos de segunda a sexta, 7h às 18h. Não há departamento de coordenação. As datas de voz e alerta de espera estão desligadas.
+- **Pendências:** horário da escola (base diz 7h às 17h; WorkChat diz 7h às 18h); licença de IA; acesso à API; ligar alerta de espera; se a escola usa TOTVS Educacional (notas e faltas).
+- **Venda do serviço:** a escola paga a API e o WorkChat direto; o serviço do Davi é cobrado à parte (implantação + mensalidade). Preço só depois das informações que faltam e da licença.
