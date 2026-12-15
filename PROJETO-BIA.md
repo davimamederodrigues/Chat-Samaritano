@@ -104,3 +104,5 @@ Sem N8N: a Samara será código próprio usando a API do Claude.
 **Coordenações (14/12/2026):** Etapa 1 (G1 ao 2º ano): Kelly. Etapa 2 (3º ao 8º ano): Daiane, com contato direto. Etapa 3 (9º ano ao Ensino Médio): Márcio e Kaka. Kelly, Márcio e Kaka são atendidos por meio da secretaria.
 
 **Ajustes após testes em lote (14/12/2026):** respostas sem asteriscos; interessado só é registrado com nome e telefone; procedimentos que não estão na base não são sugeridos, só encaminhados.
+
+**Recesso de fim de ano (15/12/2026):** a Samara não fala de recesso nem de planejamento da equipe em janeiro; a secretaria atende normalmente nesse período. Retirado de `conhecimento/11-calendario-2027.md`.

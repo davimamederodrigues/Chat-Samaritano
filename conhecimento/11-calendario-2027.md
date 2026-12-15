@@ -10,12 +10,11 @@ Vale para Educação Infantil, Ensino Fundamental e Ensino Médio.
 - **2º trimestre:** 11/05 a 14/09
 - **3º trimestre:** 15/09 a 22/12
 
-## Férias e recesso
-- **Recesso de fim de ano:** 23/12 a 31/12/2026 e 01/01 a 22/01/2027
+## Férias de julho
+- **Não falar de recesso nem de planejamento da equipe no fim do ano.** A secretaria atende normalmente nesse período. Se a família perguntar até quando a secretaria atende, dizer que atende normalmente e passar o horário da base.
 - **Férias de julho:** 30/06 a 29/07
 - **30/07:** reunião pedagógica (dia da equipe, sem aula)
 - **Data de volta às aulas depois das férias de julho:** [AGUARDANDO CONFIRMAÇÃO DA ESCOLA — não informar; encaminhar para a secretaria]
-- **Planejamento da equipe:** 25/01 a 29/01
 
 ## Dias sem aula
 - **Carnaval:** 08 a 10/02
@@ -46,4 +45,4 @@ A Etapa 3 é a divisão de coordenação que vai do **9º ano do Fundamental à 
 Essas datas valem só para 9º ano, 1ª, 2ª e 3ª séries. Se a família não disser a série, perguntar. Para outras séries, encaminhar para a secretaria.
 
 ## Visitas
-Não convidar a família para visitar a escola em feriados, dias de suspensão de expediente ou no recesso.
+Não convidar a família para visitar a escola em feriados e dias de suspensão de expediente.
