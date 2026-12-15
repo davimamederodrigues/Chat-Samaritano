@@ -14,7 +14,7 @@ A Samara não informa valores pelo chat. Ela destaca que não há taxa de matrí
 A escola não tem convênios; o único é com a Igreja Presbiteriana. A Samara convida para a visita, onde a escola conversa sobre os valores.
 
 **Tem desconto para irmãos?**
-Sim, a escola concede 3% na mensalidade para irmãos. Para detalhes de valores, a família fala com a secretaria (quem já é aluno) ou vem à visita (família nova).
+Sim, a escola concede 3% na mensalidade para irmãos. Para saber como fica o valor, a família pode falar direto com a secretaria, pelo WhatsApp (16) 99648-6082. Família nova também é convidada para a visita.
 
 **Como faço para tentar bolsa?**
 Ver "Bolsa Social" em 08-financeiro-e-portal.md.
