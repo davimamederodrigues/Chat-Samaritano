@@ -114,3 +114,5 @@ Sem N8N: a Samara será código próprio usando a API do Claude.
 - Departamentos no WorkChat: Secretaria, (16) 99648-6082, e Financeiro, (16) 99196-4713, ambos de segunda a sexta, 7h às 18h. Não há departamento de coordenação. As datas de voz e alerta de espera estão desligadas.
 - **Pendências:** horário da escola (base diz 7h às 17h; WorkChat diz 7h às 18h); licença de IA; acesso à API; ligar alerta de espera; se a escola usa TOTVS Educacional (notas e faltas).
 - **Venda do serviço:** a escola paga a API e o WorkChat direto; o serviço do Davi é cobrado à parte (implantação + mensalidade). Preço só depois das informações que faltam e da licença.
+
+**Material para o WorkChat (15/12/2026):** pasta `workchat/` com o texto da aba Prompt (`prompt-workchat.md`), as mensagens do agente (`mensagens-do-agente.md`) e o roteiro de uso e testes (`LEIA-ME.md`). Versão da Samara para WhatsApp: sem as linhas técnicas, com resumo e transferência para Secretaria ou Financeiro. Só será usado depois da licença de IA. A base continua em `conhecimento/`. O restante depende das respostas da escola e do suporte do Worknow.
